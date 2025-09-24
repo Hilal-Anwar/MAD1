@@ -60,13 +60,21 @@
      border: 1px solid black;
      border-radius: 5px;
      text-align: center;
-     background-image: url(../img/af.png);
    }
 
    .my-work {
      display: flex;
      width: 100%;
+     flex-wrap: inherit;
    }
+
+   /* When screen width is less than 768px, allow wrapping */
+   @media (max-width: 768px) {
+      .my-work{
+       flex-wrap: wrap;
+     }
+   }
+
 
    footer {
      background-color: #1a1a1a;
@@ -78,14 +86,16 @@
 
    .resume-button {
      background-color: #fafafa;
+     border: 1px solid black;
      width: 150px;
      display: block;
      margin-left: auto;
      margin-right: auto;
-
-     padding: 10px;
+     font-family: myFirstFontBold;
+     padding: 15px;
    }
 
-   .resume-button .a {
-     text-decoration: none
+   .button {
+     text-decoration: none;
+     color: #000;
    }
