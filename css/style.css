@@ -1,0 +1,91 @@
+   body,
+   html {
+     margin: 0;
+     padding: 0;
+     height: 100%;
+   }
+
+   .wrapper {
+     display: flex;
+     flex-direction: column;
+     min-height: 100vh;
+   }
+
+   .content {
+     flex: 1;
+     padding: 20px;
+   }
+
+   @font-face {
+     font-family: myFirstFont;
+     src: url(../font/Gilroy-Light.otf);
+   }
+
+   @font-face {
+     font-family: myFirstFontBold;
+     src: url(../font/Gilroy-ExtraBold.otf);
+   }
+
+
+
+   .about {
+     margin: 0px;
+     background-color: #000000;
+     padding: 3%;
+     color: white;
+     font-family: myFirstFont;
+     font-size: 20px;
+     text-align: center;
+   }
+
+   .circular-image {
+     width: 250px;
+     height: 250px;
+     border-radius: 50%;
+     object-fit: cover;
+     display: block;
+     margin-left: auto;
+     margin-right: auto;
+   }
+
+   h1 {
+     text-align: center;
+   }
+
+   .my-work>.af {
+     width: auto;
+     height: auto;
+     margin: 10px;
+     padding: 25px;
+     border: 1px solid black;
+     border-radius: 5px;
+     text-align: center;
+     background-image: url(../img/af.png);
+   }
+
+   .my-work {
+     display: flex;
+     width: 100%;
+   }
+
+   footer {
+     background-color: #1a1a1a;
+     color: #f2f2f2;
+     padding: 20px;
+     text-align: center;
+     font-family: Arial, sans-serif;
+   }
+
+   .resume-button {
+     background-color: #fafafa;
+     width: 150px;
+     display: block;
+     margin-left: auto;
+     margin-right: auto;
+
+     padding: 10px;
+   }
+
+   .resume-button .a {
+     text-decoration: none
+   }
